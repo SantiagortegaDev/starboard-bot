@@ -53,7 +53,7 @@ sometimes you need to create a virtual enviroment to install the packages, so cr
   ```
   
 ```
-pip install requirements.txt
+pip install -r requirements.txt
 ```
 
 remember to place your discord token in the .env like the .env.example
