@@ -49,7 +49,7 @@ sometimes you need to create a virtual enviroment to install the packages, so cr
   python3 -m venv venv
   ```
 - ```
-  source .venv/bin/activate
+  source venv/bin/activate
   ```
   
 ```
